@@ -1,4 +1,4 @@
-guide4you-builder v1.1.3 is needed
+guide4you-builder >= v1.1.3 is needed
 
 the linked repositories have to be cloned into the parent folder of the linking repository.
 
