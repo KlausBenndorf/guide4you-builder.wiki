@@ -4,9 +4,9 @@ the linked repositories have to be cloned into the parent folder of the linking 
 
 add the following commands to the scripts section in the package.json:
 
-``"linkRepos": "g4u-link guide4you etc",``
+``"linkRepos": "g4u-link guide4you guide4you-module-search ...",``
 
-``"unlinkRepos": "g4u-unlink guide4you etc"``
+``"unlinkRepos": "g4u-unlink guide4you guide4you-module-search ..."``
 
 don't include guide4you-builder and guide4you-proxy.
 
